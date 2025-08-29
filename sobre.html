@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Sobre o Ecovision</title>
+  <link rel="stylesheet" href="stylesobre.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="#ods12">ODS 12</a></li>
+        <li><a href="#participacao">Participação</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h1>Sobre o Ecovision</h1>
+    <div id="imgEcovision">
+      <img src="https://i.imgur.com/VOFUoUZ.png" alt="Totem e lixeira inteligente Ecovision">
+    </div>
+  
+    <p>O Ecovision propõe a instalação de lixeiras inteligentes, conectadas a totens informativos com telas LED e alimentadas por painéis solares. O objetivo é reduzir o desperdício e incentivar a reciclagem nos bairros participantes, alinhando-se aos Objetivos de Desenvolvimento Sustentável da ONU, principalmente o ODS 12.</p>
+
+    <h2>Objetivos do Projeto</h2>
+    <p>Este projeto visa promover o consumo consciente e sustentável, incentivando a redução do desperdício e a reciclagem de resíduos urbanos. Com a ajuda de tecnologias como totens digitais e lixeiras inteligentes, o Ecovision busca envolver a comunidade na gestão de resíduos e no consumo responsável.</p>
+    
+    <h2>Impacto Esperado</h2>
+    <p>O Ecovision não apenas visa reduzir a quantidade de resíduos plásticos e orgânicos, mas também criar um sistema de recompensas para estimular os moradores a participarem ativamente da reciclagem. O projeto oferece tokens que podem ser usados em comércios locais, motivando a população a contribuir com práticas mais ecológicas.</p>
+
+    <h2>Estrutura do Projeto</h2>
+
+    <ul>
+      <li>Lixeiras inteligentes conectadas a sensores e a totens informativos com painel LED.</li>
+      <li>Sistema de pontuação para reciclagem, com recompensas em comércios locais.</li>
+      <li>Integração com plataformas digitais para monitoramento e gestão de resíduos.</li>
+    </ul>
+
+    <h2>Como Funciona?</h2>
+    <p>Ao utilizar o Ecovision, os moradores têm a chance de monitorar o desempenho da reciclagem em seus bairros através dos totens. Cada resíduo reciclado adiciona pontos ao bairro e aos participantes, gerando créditos para utilizar em lojas parceiras.</p>
+
+    <a href="index.html" class="btn">Voltar para Home</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ecovision. Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    // Scroll suave
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Animação ao rolar
+    const sections = document.querySelectorAll("section");
+    const showSection = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < triggerBottom) {
+          sec.classList.add("visible");
+        }
+      });
+    };
+    window.addEventListener("scroll", showSection);
+    window.addEventListener("load", showSection);
+  </script>
+</body>
+</html>
